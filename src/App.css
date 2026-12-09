@@ -1,0 +1,282 @@
+
+/* Main dashboard */
+
+.app-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fb;
+  font-family: Arial, sans-serif;
+  color: #253047;
+}
+
+.dashboard-header {
+  background: #243b64;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 10px;
+  font-size: 30px;
+}
+
+.dashboard-header p {
+  margin: 0;
+  color: #dce5f5;
+}
+
+/* Form */
+
+.form-container {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-container h2 {
+  margin-top: 0;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.controls-container input,
+.controls-container select {
+  padding: 11px;
+  border: 1px solid #d5dbe6;
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+}
+
+.marks-inputs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.add-btn,
+.sort-btn {
+  background: #315ca8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-btn:hover,
+.sort-btn:hover {
+  background: #234780;
+}
+
+.error-message {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Summary cards */
+
+.summary-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.summary-card h3 {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+.summary-card p {
+  font-size: 23px;
+  font-weight: bold;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.summary-card small {
+  display: block;
+  margin-top: 8px;
+  color: #64748b;
+}
+
+.passed-text {
+  color: #16a34a;
+}
+
+.failed-text {
+  color: #dc2626;
+}
+
+/* Search, filter and sorting */
+
+.controls-container {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.controls-container input {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Student table */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1050px;
+}
+
+th,
+td {
+  padding: 14px 12px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+th {
+  background: #243b64;
+  color: white;
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  filter: brightness(0.97);
+}
+
+.pass-row {
+  background: #ecfdf3;
+}
+
+.fail-row {
+  background: #fff0f0;
+}
+
+.pass-badge,
+.fail-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.pass-badge {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.fail-badge {
+  background: #fecaca;
+  color: #991b1b;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #991b1b;
+}
+
+.no-results {
+  background: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+  color: #64748b;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  margin-top: 35px;
+  padding: 15px;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+  .summary-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .marks-inputs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .app-container {
+    padding: 15px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 23px;
+  }
+
+  .summary-container {
+    grid-template-columns: 1fr;
+  }
+
+  .marks-inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .controls-container {
+    flex-direction: column;
+  }
+
+  .controls-container input,
+  .controls-container select,
+  .sort-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
